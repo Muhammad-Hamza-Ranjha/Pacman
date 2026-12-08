@@ -1,0 +1,10 @@
+.env
+.vs/
+x64/
+Pacman/x64/
+*.user
+*.obj
+*.ilk
+*.pdb
+*.ipch
+bin/
